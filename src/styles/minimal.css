@@ -314,9 +314,9 @@ button:disabled {
   place-items: center;
   padding-bottom: 1px;
   border-radius: 2px;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--ink-3);
   background: transparent;
-  color: var(--ink);
+  color: var(--ink-3);
   font-family: var(--font-serif);
   font-weight: 500;
   line-height: 1;
@@ -325,8 +325,8 @@ button:disabled {
 }
 
 .brand:hover .brand-seal {
-  border-color: var(--ink-hover);
-  color: var(--ink-hover);
+  border-color: var(--ink);
+  color: var(--ink);
 }
 
 /* ---------- Top bar: pure text navigation ---------- */

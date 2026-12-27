@@ -60,7 +60,7 @@ pnpm test:e2e     # Playwright
 
 许可与致谢
 
-MIT-NC（MIT + 非商业限制）。
+MIT-NC（MIT + No Claude 条款）：MIT 部分允许自由使用、修改与分发；附加条款限制 Claude / Anthropic AI 使用本软件或将其用于训练、评估与改进模型。
 基于 GoMusic（TXT 兜底路径）、CloudMusicFree（公开解析镜像来源）、PlaylistBoard（分页思路参考）；使用 Meting 公开镜像与 Microlink；字体 Noto Serif SC（OFL 1.1）、Lucide（ISC）及 React、Vite 等依赖，各自保留原许可。
 
 GitHub About 一句话

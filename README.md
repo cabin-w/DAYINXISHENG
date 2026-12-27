@@ -8,7 +8,7 @@
 把网易云歌单链接粘进来，或上传 GoMusic 导出的 TXT；应用先算出一份**数据底稿**（年代分布与倾向、重复艺人、艺人集中度、专辑集中度），再把这份底稿和全部曲目交给 DeepSeek 或 OpenAI API，按「个人音乐审美分析引擎｜Mobile Edition」生成一份有证据、有层次的审美画像：听什么、喜欢到什么深度、哪些是核心趣味／延伸趣味／独立趣味、有没有隐性的审美暗流、审美边界在哪里。**不按时间顺序写报告，也不把歌单新旧排列当主线。**
 
 纯前端、零配置解析、无账号、无自有后端、无埋点，可部署 GitHub Pages。  
-**仓库：** [cabin-w/DAYINXISHENG](https://github.com/cabin-w/DAYINXISHENG) · **GitHub：** [github.com/cabin-w](https://github.com/cabin-w) · **协议：** [MIT-NC](LICENSE)（MIT + 非商业限制） · **基于：** [GoMusic](https://github.com/Bistutu/GoMusic)、[CloudMusicFree](https://github.com/Wang-Anyi/CloudMusicFree)
+**仓库：** [cabin-w/DAYINXISHENG](https://github.com/cabin-w/DAYINXISHENG) · **GitHub：** [github.com/cabin-w](https://github.com/cabin-w) · **协议：** [MIT-NC](LICENSE)（MIT + No Claude） · **基于：** [GoMusic](https://github.com/Bistutu/GoMusic)、[CloudMusicFree](https://github.com/Wang-Anyi/CloudMusicFree)
 
 **纯文字技术向仓库简介（功能与技术栈）：** [`docs/repo-intro.md`](docs/repo-intro.md)
 
@@ -167,16 +167,11 @@ pnpm test:e2e     # Playwright：8 条端到端旅程（含 axe 自动无障碍�
 
 ---
 
-## 部署到 GitHub Pages
+## 构建与打包
 
-仓库：`https://github.com/cabin-w/DAYINXISHENG`；启用 Pages 后地址为 `https://cabin-w.github.io/DAYINXISHENG/`。
+`pnpm build` 生成纯静态站点 `dist/`（含 `.nojekyll`、`favicon.svg`、PWA 图标、`style-sample.html` 与全部资源）。`vite.config.ts` 使用 `base: './'`，可直接部署到任意子路径的静态托管。
 
-- **`main`**：源码 + CI（`.github/workflows/ci.yml`：单测 → 构建 → E2E，不负责部署）。
-- **`gh-pages`**：已经构建好的纯静态站点（`dist/` 内容 + `.nojekyll`），可直接发布，无需等待构建。
-
-**发布步骤**：打开仓库 **Settings → Pages → Build and deployment → Source**，选 **Deploy from a branch**，Branch 选 **`gh-pages` / (root)**，点 **Save**。约 1 分钟后访问 `https://cabin-w.github.io/DAYINXISHENG/`。
-
-`vite.config.ts` 使用 `base: './'`，项目子路径无需改配置；无需任何 Secrets。
+`main` 分支带 CI（`.github/workflows/ci.yml`：单测 → 构建 → E2E），不自动部署，也不需要任何 Secrets 或服务端。
 
 ---
 
@@ -241,14 +236,14 @@ pnpm test:e2e     # Playwright：8 条端到端旅程（含 axe 自动无障碍�
 ├─ tests/e2e/app.spec.ts      # Playwright：8 条旅程
 ├─ docs/prompt-engineering.md
 ├─ public/style-sample.html       # 极简主义样本卡片 1:1 还原
-├─ public/ · .github/workflows/deploy.yml · LICENSE (MIT-NC) · README.md
+├─ public/ · .github/workflows/ci.yml · LICENSE (MIT-NC) · README.md
 ```
 
 ---
 
 ## 基于与协议
 
-本项目以 **MIT-NC**（[MIT License + 非商业限制](LICENSE)）发布：可自由用于个人、学习与非商业项目；未经版权人事先书面许可，不得商用。第三方组件与服务保持各自许可。
+本项目以 **MIT-NC**（[MIT License + No Claude 条款](LICENSE)）发布：MIT 部分允许自由使用、修改、分发（包括商业用途）；附加的 **No Claude** 条款限制 Claude / Anthropic AI 使用本软件，或将其用于训练、微调、评估与改进模型。第三方组件与服务保持各自许可。
 
 **基于**
 

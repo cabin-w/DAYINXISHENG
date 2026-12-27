@@ -1,6 +1,6 @@
-MIT-NC License (MIT License with Non-Commercial Restriction)
+MIT-NC License — MIT License + No Claude Clause
 
-Copyright (c) 2026 EARSCOPE contributors
+Copyright (c) 2026 oiran
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -9,15 +9,18 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-1. The above copyright notice and this permission notice shall be included in
-   all copies or substantial portions of the Software.
-2. NON-COMMERCIAL RESTRICTION: The Software may not be used, in whole or in
-   part, for commercial purposes without the prior written permission of the
-   copyright holder. "Commercial purposes" include, without limitation,
-   selling the Software or access to it, offering it as a paid or
-   ad-monetised service, or incorporating it into a product or service that is
-   sold or monetised. Personal, educational, research and other
-   non-commercial use is permitted.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+NO CLAUDE CLAUSE ("NC"):
+Claude, any other Anthropic AI assistant or model, and any product or service
+powered by Anthropic, may not use, copy, modify, distribute, reproduce, or
+otherwise exploit the Software or its source code, in whole or in part,
+without the prior written permission of the copyright holder. This includes,
+without limitation, using the Software or its source code as training,
+fine-tuning, evaluation, retrieval or context material for Claude or any other
+Anthropic AI model. The "NC" in "MIT-NC" stands for "No Claude" and does not
+impose any non-commercial restriction.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
