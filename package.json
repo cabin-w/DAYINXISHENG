@@ -1,0 +1,45 @@
+{
+  "name": "dayin-xisheng",
+  "private": true,
+  "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "packageManager": "pnpm@11.28.5",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "type": "module",
+  "description": "从歌单数据到个人音乐审美画像的纯前端应用：React + TypeScript + Vite，DeepSeek / OpenAI，内置网易云解析与 TXT 兜底，完整引用校验。",
+  "homepage": "https://cabin-w.github.io/DAYINXISHENG/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cabin-w/DAYINXISHENG.git"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "preview:test": "vite preview --host 127.0.0.1 --port 4173",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-serif-sc": "^6.0.0",
+    "jsonrepair": "^3.15.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7"
+  }
+}

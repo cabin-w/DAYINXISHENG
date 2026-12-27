@@ -1,0 +1,9 @@
+packages:
+  - '.'
+
+allowBuilds:
+  esbuild: true
+
+# Flat linking keeps Vite's dependency graph resolvable on Windows runners and
+# GitHub Actions. esbuild needs its install script to place the native binary.
+nodeLinker: hoisted
