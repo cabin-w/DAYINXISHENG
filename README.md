@@ -3,7 +3,36 @@
 > DA YIN XI SHENG  
 > 从声音中描摹审美的脉络。
 
+## 目录结构
 
+```
+.
+├─ src/
+│  ├─ App.tsx                 # 首页 / 生成 / 报告 / 设置 / TXT 上传 / toast
+│  ├─ components/
+│  │  ├─ Home.tsx             # 两条来源切换 + composer + 模型状态 + 页脚
+│  │  ├─ PlaylistConsole.tsx  # 网易云链接：链接行 + 生成报告
+│  │  ├─ RunPanel.tsx         # 生成中 / 错误面板（GoMusic TXT 引导 + 上传）
+│  │  ├─ ReportView.tsx       # 概况 / 数据底稿与细线图表 / 流派 / 画像 / 暗流 / 章节 / 重听 / 留白
+│  │  ├─ SettingsSheet.tsx    # 两家模型 / API Key / 视角 / 提示词 / 本机数据
+│  │  └─ TopBar（纯文字）/ Brand（仅图标）
+│  ├─ content/ providers.ts（仅 DeepSeek 与 OpenAI）/ site.ts / lenses.ts
+│  ├─ lib/
+│  │  ├─ dataBrief.ts         # 全量曲目统计：年代 / 重复艺人 / 艺人 & 专辑集中度
+│  │  ├─ builtinParser.ts     # 网易云公开镜像 + 1000 首分页 + 年份/专辑/时长
+│  │  ├─ txtPlaylist.ts       # GoMusic TXT 解析
+│  │  ├─ prompt.ts            # 个人音乐审美分析引擎｜Mobile Edition；prompt 1.4
+│  │  ├─ llm.ts / report.ts / markdown.ts / sampling.ts / share.ts / storage.ts
+│  │  └─ errors.ts / format.ts / gomusic.ts
+│  ├─ data/                   # demo 歌单、sampleReport 测试样本
+│  └─ styles/
+├─ tests/e2e/app.spec.ts      # Playwright：8 条旅程
+├─ docs/prompt-engineering.md
+├─ public/style-sample.html       # 极简主义样本卡片 1:1 还原
+├─ public/ · .github/workflows/ci.yml · LICENSE (MIT-NC) · README.md
+```
+
+---
 ## 数据与隐私
 
 **没有自有后端**；构建产物是纯静态文件。
@@ -44,38 +73,6 @@ pnpm test:e2e     # Playwright：8 条端到端旅程（含 axe 自动无障碍�
 `pnpm build` 生成纯静态站点 `dist/`（含 `.nojekyll`、`favicon.svg`、PWA 图标、`style-sample.html` 与全部资源）。`vite.config.ts` 使用 `base: './'`，可直接部署到任意子路径的静态托管。
 
 `main` 分支带 CI（`.github/workflows/ci.yml`：单测 → 构建 → E2E），不自动部署，也不需要任何 Secrets 或服务端。
-
----
-
-
-## 目录结构
-
-```
-.
-├─ src/
-│  ├─ App.tsx                 # 首页 / 生成 / 报告 / 设置 / TXT 上传 / toast
-│  ├─ components/
-│  │  ├─ Home.tsx             # 两条来源切换 + composer + 模型状态 + 页脚
-│  │  ├─ PlaylistConsole.tsx  # 网易云链接：链接行 + 生成报告
-│  │  ├─ RunPanel.tsx         # 生成中 / 错误面板（GoMusic TXT 引导 + 上传）
-│  │  ├─ ReportView.tsx       # 概况 / 数据底稿与细线图表 / 流派 / 画像 / 暗流 / 章节 / 重听 / 留白
-│  │  ├─ SettingsSheet.tsx    # 两家模型 / API Key / 视角 / 提示词 / 本机数据
-│  │  └─ TopBar（纯文字）/ Brand（仅图标）
-│  ├─ content/ providers.ts（仅 DeepSeek 与 OpenAI）/ site.ts / lenses.ts
-│  ├─ lib/
-│  │  ├─ dataBrief.ts         # 全量曲目统计：年代 / 重复艺人 / 艺人 & 专辑集中度
-│  │  ├─ builtinParser.ts     # 网易云公开镜像 + 1000 首分页 + 年份/专辑/时长
-│  │  ├─ txtPlaylist.ts       # GoMusic TXT 解析
-│  │  ├─ prompt.ts            # 个人音乐审美分析引擎｜Mobile Edition；prompt 1.4
-│  │  ├─ llm.ts / report.ts / markdown.ts / sampling.ts / share.ts / storage.ts
-│  │  └─ errors.ts / format.ts / gomusic.ts
-│  ├─ data/                   # demo 歌单、sampleReport 测试样本
-│  └─ styles/
-├─ tests/e2e/app.spec.ts      # Playwright：8 条旅程
-├─ docs/prompt-engineering.md
-├─ public/style-sample.html       # 极简主义样本卡片 1:1 还原
-├─ public/ · .github/workflows/ci.yml · LICENSE (MIT-NC) · README.md
-```
 
 ---
 
